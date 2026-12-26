@@ -31,13 +31,15 @@ The application brings operators, technicians, safety officers, supervisors, mai
 
 Explore GearUp's complete operational lifecycle, including breakdown reporting, work order management, safety verification, AI-assisted operations, QR integration and intelligent workflow automation.
 
-PASTE_END_TO_END_VIDEO_URL_HERE
+
+https://github.com/user-attachments/assets/dbd7f605-dedd-46f6-a63a-dd41857337db
 
 ### 02 — Frontend & User Experience
 
 Explore the application's role-based dashboards, operational interfaces, navigation, data visualization and user experience developed using ServiceNow UI Builder and Service Portal.
 
-PASTE_FRONTEND_VIDEO_URL_HERE
+
+https://github.com/user-attachments/assets/47f1f416-2f68-49ec-9939-f051a7455915
 
 ---
 
@@ -75,61 +77,50 @@ PASTE_FRONTEND_VIDEO_URL_HERE
 
 ## 🔄 End-to-End Application Workflow
 
+> From equipment breakdown to operational intelligence — one connected maintenance lifecycle.
+
 ```mermaid
-flowchart TD
-    A["Operator identifies equipment breakdown"] --> B["Report breakdown"]
-    B --> C["Create maintenance work order"]
-    C --> D["Supervisor reviews and coordinates"]
-    D --> E["Technician receives work order"]
+flowchart LR
 
-    E --> F{"LOTO required?"}
+    A["01 · REPORT<br/>Equipment Breakdown"]
+    B["02 · COORDINATE<br/>Work Order"]
+    C["03 · SECURE<br/>LOTO Safety"]
+    D["04 · EXECUTE<br/>Maintenance"]
+    E["05 · RESTORE<br/>Work Order Closure"]
+    F["06 · OPTIMIZE<br/>Operational Monitoring"]
 
-    F -->|Yes| G["Safety officer reviews LOTO permit"]
-    G --> H["Isolation and safety verification"]
-    H --> I{"Safety verified?"}
-    I -->|No| H
-    I -->|Yes| J["Technician performs maintenance"]
+    A --> B --> C --> D --> E --> F
 
-    F -->|No| J
+    VA["Virtual Agent"] -.-> A
+    QR["QR Access"] -.-> A
+    AI["Now Assist"] -.-> B
 
-    J --> K["Record repair details and parts used"]
-    K --> L{"LOTO release required?"}
-    L -->|Yes| M["Verify safety release"]
-    L -->|No| N["Restore equipment"]
-    M --> N
+    F --> PM["Preventive Maintenance"]
+    F --> SH["Shift Handover"]
+    F --> DB["Operational Dashboards"]
 
-    N --> O["Update work order and downtime"]
-    O --> P["Complete maintenance lifecycle"]
+    classDef process fill:#DBEAFE,stroke:#3B82F6,color:#1E40AF,stroke-width:1.5px
+    classDef intelligence fill:#EDE9FE,stroke:#8B5CF6,color:#5B21B6
+    classDef safety fill:#FFEDD5,stroke:#F97316,color:#9A3412
+    classDef outcome fill:#DCFCE7,stroke:#22C55E,color:#166534
 
-    P --> Q{"Repeat failure identified?"}
-    Q -->|Yes| R["Preventive maintenance review"]
-    Q -->|No| S["Operational monitoring"]
-    R --> S
-
-    S --> T["Plant management dashboards"]
-    S --> U["Digital shift handover"]
-
-    V["Virtual Agent - Breakdown Diagnosis"] -.-> B
-    V -.-> J
-    W["Now Assist - Summarization"] -.-> D
-    X["QR-enabled access"] -.-> B
-
-    classDef start fill:#0F766E,color:#fff,stroke:#0F766E
-    classDef process fill:#EFF6FF,color:#1E3A8A,stroke:#60A5FA
-    classDef decision fill:#FEF3C7,color:#92400E,stroke:#F59E0B
-    classDef safety fill:#FEE2E2,color:#991B1B,stroke:#EF4444
-    classDef ai fill:#F3E8FF,color:#6B21A8,stroke:#A855F7
-    classDef complete fill:#DCFCE7,color:#166534,stroke:#22C55E
-
-    class A start
-    class B,C,D,E,J,K,N,O,R process
-    class F,I,L,Q decision
-    class G,H,M safety
-    class V,W,X ai
-    class P,S,T,U complete
+    class A,B,D,E process
+    class VA,QR,AI intelligence
+    class C safety
+    class F,PM,SH,DB outcome
 ```
 
+| Stage | Application Functionality |
+|---|---|
+| **Report** | Digital breakdown reporting and AI-assisted diagnosis |
+| **Coordinate** | Work order creation, assignment and tracking |
+| **Secure** | LOTO isolation and safety verification, when required |
+| **Execute** | Maintenance execution and repair tracking |
+| **Restore** | Equipment restoration, downtime recording and closure |
+| **Optimize** | Preventive maintenance, shift handover and operational analytics |
+
 ---
+
 
 ## 🏗️ Technical Architecture
 
