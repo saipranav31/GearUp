@@ -194,59 +194,6 @@ flowchart TB
 
 ---
 
-## 🛠️ What We Developed
-
-### Database Architecture
-
-Designed 10 custom tables to support manufacturing operations and maintenance management.
-
-| Custom Table | Purpose |
-|---|---|
-| Plant | Manufacturing plant information |
-| Production Line | Production line management |
-| Asset | Equipment and machinery records |
-| Spare Part | Maintenance spare parts |
-| Work Order | Breakdown and maintenance execution |
-| LOTO Permit | Industrial safety and isolation management |
-| PM Request | Preventive maintenance requests |
-| Safety Observation | Workplace safety reporting |
-| Activity Log | Operational activity tracking |
-| Shift Handover | Shift communication and continuity |
-
-**Platform capabilities:** Task table inheritance, relational data modeling, reference fields and database indexing.
-
-### Backend & Platform Engineering
-
-- Custom scoped application development
-- Business Rules and server-side JavaScript
-- Work order lifecycle and state management
-- Maintenance and safety validation
-- Downtime and production loss tracking
-- Repeat failure and escalation tracking
-- Table-level and field-level access controls
-- Role-based application security
-
-### AI & Intelligent Automation
-
-- Virtual Agent-based breakdown diagnosis
-- Now Assist case summarization
-- Automated maintenance workflow coordination
-- Work order processing and safety validation
-- Preventive maintenance request management
-- Shift handover management
-
-### Frontend & User Experience
-
-- Role-based operational dashboards
-- Custom Service Portal interfaces
-- UI Builder pages and components
-- Interactive KPI cards and charts
-- Operational record lists and forms
-- Safety officer LOTO management interface
-- QR-enabled application accessibility
-
----
-
 ## 👥 Role-Based Application Experience
 
 | Application Role | Operational Responsibilities |
